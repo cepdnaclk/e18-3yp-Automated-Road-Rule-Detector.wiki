@@ -8,7 +8,6 @@ Our team focuses on dependability, accuracy, security and availability of our pr
 
 ## Frontend technologies 
 
-     ![Screenshot (2193)](https://user-images.githubusercontent.com/73426961/206890936-a85de15a-59c3-46fc-aaf8-2885c332ab3a.png)
-     ![Screenshot (2194)](https://user-images.githubusercontent.com/73426961/206890949-b270b401-b25b-4a28-90fe-415a792884fa.png)
-     ![Screenshot (2195)](https://user-images.githubusercontent.com/73426961/206890958-58f9ea89-9210-4c4c-8ae6-6c99adbe3cc1.png)
-
+![Screenshot (2193)](https://user-images.githubusercontent.com/73426961/206890983-689d41a4-d0bd-4023-90f0-c80704e83886.png)
+![Screenshot (2194)](https://user-images.githubusercontent.com/73426961/206890985-79fe8160-9263-48fc-bb60-6e7e2ef354a9.png)
+![Screenshot (2195)](https://user-images.githubusercontent.com/73426961/206890986-6f2721f1-4d1e-4265-a1e1-47fd61becf89.png)
