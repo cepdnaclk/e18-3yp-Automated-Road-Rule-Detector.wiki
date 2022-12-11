@@ -20,3 +20,6 @@ Our team focuses on dependability, accuracy, security and availability of our pr
 
 ![Screenshot (2196)](https://user-images.githubusercontent.com/73426961/206891069-6ebc63ce-716c-4939-b872-692a48722608.png)
 
+## Hardware components
+
+
