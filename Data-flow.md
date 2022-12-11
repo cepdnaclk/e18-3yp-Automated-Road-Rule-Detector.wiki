@@ -1,3 +1,3 @@
 # Data flow
 
-![3yp2](https://user-images.githubusercontent.com/100000096/199400282-03188e00-7153-4c6c-a572-3ad36739bc78.PNG)
+![Screenshot (2190)](https://user-images.githubusercontent.com/73426961/206884495-34cb3ba0-763d-4b71-ad81-ceff2b5342dc.png)
