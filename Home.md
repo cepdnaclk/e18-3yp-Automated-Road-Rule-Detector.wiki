@@ -1,4 +1,4 @@
-Welcome to the e18-3yp-Automated-Road-Rule-Detector wiki!
+## Welcome to the e18-3yp-Automated-Road-Rule-Detector wiki!
 
 ![Screenshot (2192)](https://user-images.githubusercontent.com/73426961/206885838-d02b109f-53ea-45e2-8afd-eaa0ca2c6be1.png)
 
